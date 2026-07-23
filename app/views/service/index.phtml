@@ -1,0 +1,8 @@
+<h1>Услуги</h1>
+<?php		
+	echo '<ul>';
+	foreach (App\config\DB::serviceData() as $value) {
+		echo '<li>'.$value.'</li>';
+	}
+	echo '</ul>';	
+?>

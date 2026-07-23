@@ -1,0 +1,17 @@
+{
+    "name": "sf/php_mvc",
+    "type": "project",
+    "license": "BSD",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "adsged"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}

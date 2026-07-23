@@ -1,0 +1,61 @@
+﻿body {
+  background-color: #CCC;
+  font: normal 16px/22px Arial, Helvetica, sans-serif;
+  color: #444;
+}
+.container {
+	max-width: 900px;
+	margin: 0 auto;
+	background-color: #FFF;
+}
+header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 30px;
+	border-bottom: 1px dotted #CCC;
+}
+.top-menu {
+	display: flex;
+	gap: 25px;	
+	flex-wrap: wrap;
+}
+.top-menu li {
+	font-size: 18px;
+	line-height: 26px;
+	list-style: none;
+}
+.top-menu a {	
+	transition: color ease 0.4s;
+}
+.top-menu a:hover,
+.top-menu a:active {	
+	text-decoration: none;
+}
+h1 {
+	margin-bottom: 30px;
+}
+
+main {
+	padding: 50px 30px;
+}
+footer {
+	padding: 30px;
+	border-top: 1px dotted #CCC;
+}
+
+.card {
+	padding-bottom: 20px;
+	border-bottom: 1px dashed #EEE;
+	margin-bottom: 20px;
+}
+.card:last-child {
+	border-bottom: none;
+}
+.card-title {
+	font-size: 20px;
+	line-height: 26px;
+}
+.card .link {
+	font-style: italic;
+}
